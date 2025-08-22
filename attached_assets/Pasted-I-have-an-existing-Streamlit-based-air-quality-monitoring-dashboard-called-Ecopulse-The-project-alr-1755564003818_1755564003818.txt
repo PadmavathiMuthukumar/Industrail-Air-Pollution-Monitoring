@@ -1,0 +1,68 @@
+I have an existing Streamlit-based air quality monitoring dashboard called Ecopulse. The project already includes:
+
+main.py → entry point
+
+dashboard.py → Streamlit UI
+
+ingest.py → simulated MQTT/CSV data feed
+
+gas_data.csv → simulated CO₂, NO₂, SO₂ data
+
+Role-based dashboards (Factory and Government/Admin)
+
+Impact Score and Forecast Scenario features
+
+Problem: The current project works inside Replit AI but fails when downloaded and run locally in VS Code or other environments. Also, the dashboard currently shows only the Impact Score statically, without live real-time updates.
+
+Task: Act as an expert Streamlit and full-stack developer and upgrade Ecopulse with the following add-on features:
+
+1️⃣ Live Real-Time Impact Score
+
+Continuously calculate and display live Impact Score for each factory and government/admin dashboard.
+
+Dynamically update metrics every few seconds using Streamlit placeholders (st.empty()) or Plotly gauges.
+
+Ensure the dashboard refreshes automatically without requiring manual page reload.
+
+2️⃣ Live Charts / Trend Visualization
+
+Display real-time line/bar charts for CO₂, NO₂, SO₂ over the last N readings.
+
+Charts update dynamically as new data arrives from CSV or MQTT simulation.
+
+Provide moving averages or trend lines to make monitoring informative.
+
+3️⃣ Portable & VS Code-Compatible
+
+Remove any Replit-specific paths or modules.
+
+Use relative file paths (./gas_data.csv) for all data access.
+
+Include a requirements.txt with all required dependencies (streamlit, pandas, numpy, plotly).
+
+Ensure the project runs with the standard command:
+
+streamlit run main.py
+
+
+on any local machine or server.
+
+4️⃣ Integration with Existing Features
+
+Maintain role-based dashboards for Factory and Government/Admin.
+
+Keep forecast slider, threshold alerts, recommendations, and UI/UX features intact.
+
+Update Impact Score, charts, and forecasts in real-time using the simulated CSV or MQTT data feed.
+
+5️⃣ Output Expectation
+
+Fully updated project files (main.py, dashboard.py, ingest.py, gas_data.csv, requirements.txt)
+
+Live real-time Impact Score integrated into dashboards
+
+Real-time updating charts for CO₂, NO₂, SO₂
+
+Portable, fully deployable outside Replit (works in VS Code/local machine/server)
+
+Clear comments and instructions for running anywhere

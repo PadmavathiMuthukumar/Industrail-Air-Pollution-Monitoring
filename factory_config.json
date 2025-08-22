@@ -1,0 +1,182 @@
+{
+  "factories": {
+    "factory1": {
+      "name": "GreenTech Manufacturing",
+      "location": "Industrial Zone A",
+      "coordinates": {
+        "lat": 40.7128,
+        "lng": -74.0060
+      },
+      "type": "Electronics Manufacturing",
+      "capacity": "Medium",
+      "environmental_rating": "A",
+      "established": "2018",
+      "employees": 450,
+      "annual_production": "15,000 units",
+      "certifications": [
+        "ISO 14001",
+        "LEED Gold",
+        "Energy Star"
+      ],
+      "emission_targets": {
+        "co2_target": 500,
+        "no2_target": 40,
+        "so2_target": 20
+      },
+      "contact": {
+        "manager": "Sarah Johnson",
+        "email": "sarah.johnson@greentech.com",
+        "phone": "+1-555-0123"
+      },
+      "operational_hours": {
+        "start": "07:00",
+        "end": "19:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
+      },
+      "equipment": [
+        "Selective Catalytic Reduction (SCR)",
+        "Energy Recovery System",
+        "Air Quality Monitoring Network"
+      ]
+    },
+    "factory2": {
+      "name": "SteelWorks Industrial",
+      "location": "Industrial Zone B",
+      "coordinates": {
+        "lat": 40.7589,
+        "lng": -73.9851
+      },
+      "type": "Steel Production",
+      "capacity": "Large",
+      "environmental_rating": "B",
+      "established": "2012",
+      "employees": 1200,
+      "annual_production": "50,000 tons",
+      "certifications": [
+        "ISO 14001",
+        "OHSAS 18001"
+      ],
+      "emission_targets": {
+        "co2_target": 650,
+        "no2_target": 80,
+        "so2_target": 50
+      },
+      "contact": {
+        "manager": "Michael Chen",
+        "email": "michael.chen@steelworks.com",
+        "phone": "+1-555-0234"
+      },
+      "operational_hours": {
+        "start": "06:00",
+        "end": "22:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+      },
+      "equipment": [
+        "Basic Emission Control",
+        "Dust Collection System",
+        "Waste Heat Recovery"
+      ]
+    },
+    "factory3": {
+      "name": "ChemCore Processing",
+      "location": "Industrial Zone C",
+      "coordinates": {
+        "lat": 40.6892,
+        "lng": -74.0445
+      },
+      "type": "Chemical Processing",
+      "capacity": "Large",
+      "environmental_rating": "C",
+      "established": "2008",
+      "employees": 800,
+      "annual_production": "25,000 tons",
+      "certifications": [
+        "ISO 9001"
+      ],
+      "emission_targets": {
+        "co2_target": 800,
+        "no2_target": 150,
+        "so2_target": 100
+      },
+      "contact": {
+        "manager": "Dr. Emily Rodriguez",
+        "email": "emily.rodriguez@chemcore.com",
+        "phone": "+1-555-0345"
+      },
+      "operational_hours": {
+        "start": "00:00",
+        "end": "23:59",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "equipment": [
+        "Flue Gas Desulfurization",
+        "Thermal Oxidizer",
+        "Continuous Emission Monitoring"
+      ]
+    },
+    "factory4": {
+      "name": "PowerGen Facility",
+      "location": "Industrial Zone D",
+      "coordinates": {
+        "lat": 40.7505,
+        "lng": -73.9934
+      },
+      "type": "Power Generation",
+      "capacity": "Extra Large",
+      "environmental_rating": "B",
+      "established": "2015",
+      "employees": 300,
+      "annual_production": "2,500 GWh",
+      "certifications": [
+        "ISO 14001",
+        "ISO 50001",
+        "NERC Compliance"
+      ],
+      "emission_targets": {
+        "co2_target": 750,
+        "no2_target": 120,
+        "so2_target": 75
+      },
+      "contact": {
+        "manager": "James Wilson",
+        "email": "james.wilson@powergen.com",
+        "phone": "+1-555-0456"
+      },
+      "operational_hours": {
+        "start": "00:00",
+        "end": "23:59",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "equipment": [
+        "Advanced Emission Control System",
+        "Carbon Capture Technology",
+        "Real-time Monitoring Network",
+        "Scrubber System"
+      ]
+    }
+  },
+  "regional_settings": {
+    "timezone": "America/New_York",
+    "regulatory_authority": "Environmental Protection Agency",
+    "monitoring_standards": "EPA Method 19",
+    "reporting_frequency": "Hourly",
+    "alert_escalation_time": 15,
+    "compliance_thresholds": {
+      "co2_limit": 1000,
+      "no2_limit": 200,
+      "so2_limit": 150
+    }
+  },
+  "system_configuration": {
+    "data_retention_days": 365,
+    "backup_frequency": "Daily",
+    "alert_notification_methods": ["email", "dashboard", "sms"],
+    "forecast_horizon_hours": 48,
+    "quality_score_calculation": "weighted_average",
+    "impact_score_weights": {
+      "co2": 0.5,
+      "no2": 0.3,
+      "so2": 0.2
+    }
+  }
+}

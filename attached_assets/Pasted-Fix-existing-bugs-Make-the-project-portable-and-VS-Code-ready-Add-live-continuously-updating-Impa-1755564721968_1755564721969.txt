@@ -1,0 +1,114 @@
+Fix existing bugs
+
+Make the project portable and VS Code-ready
+
+Add live, continuously updating Impact Score
+
+Add live charts for CO₂, NO₂, SO₂ trends
+
+Keep role-based dashboards (Factory and Government/Admin)
+
+Add unique features and enhancements
+
+Add recommendations to reduce gas levels
+
+Here’s the full final add-on prompt:
+
+Replit AI Prompt – Live, Portable, Enhanced Ecopulse
+
+I have an existing Streamlit-based air quality monitoring dashboard called Ecopulse. The project currently includes:
+
+main.py → entry point
+
+dashboard.py → Streamlit UI
+
+ingest.py → simulated MQTT/CSV data feed
+
+gas_data.csv → simulated CO₂, NO₂, SO₂ data
+
+Role-based dashboards (Factory and Government/Admin)
+
+Impact Score and Forecast Scenario features
+
+Problems / Limitations:
+
+The project works only inside Replit AI; it breaks when downloaded and run locally (VS Code or other machines)
+
+The dashboard currently shows only static Impact Score, without live real-time updates
+
+Some bugs and logical issues exist
+
+No recommendations for reducing gas levels
+
+The project can be more unique and informative
+
+Task: Act as an expert Streamlit and full-stack developer and upgrade Ecopulse with the following requirements:
+
+1️⃣ Fix Bugs & Make Project Portable
+
+Fix all existing errors, logical issues, and broken charts
+
+Remove Replit-specific paths or modules
+
+Use relative file paths (./gas_data.csv) for all data access
+
+Include a requirements.txt with all dependencies (streamlit, pandas, numpy, plotly)
+
+Ensure the project runs anywhere with:
+
+streamlit run main.py
+
+
+Fully compatible with VS Code, local machines, or servers
+
+2️⃣ Live, Continuously Updating Impact Score
+
+Dynamically calculate Impact Score for each factory and government/admin dashboard
+
+Update every few seconds using Streamlit placeholders (st.empty()) or Plotly gauges
+
+Reflect changes immediately as new simulated CSV or MQTT data arrives
+
+3️⃣ Live Charts / Trend Visualization
+
+Display real-time line/bar charts for CO₂, NO₂, SO₂ over the last N readings
+
+Charts update dynamically with new data
+
+Optionally include moving averages or forecasted trends for future pollution levels
+
+4️⃣ Role-Based Dashboards
+
+Factory Role: Shows only its own data, live Impact Score, live charts, forecast slider, alerts, and recommendations
+
+Government/Admin Role: Shows all factories, Impact Score comparisons, live charts, alerts, and forecast scenarios
+
+5️⃣ Recommendations & Enhancements
+
+Provide specific recommendations to reduce gas levels based on current readings
+
+Include alerts and color-coded warnings for high emission levels
+
+Add unique and informative features to make the dashboard stand out, such as:
+
+Interactive forecast scenarios
+
+Side-by-side comparisons of factories
+
+Summary statistics or suggested actions for compliance improvement
+
+6️⃣ Output Expectation
+
+Fully corrected, enhanced, and portable project files: main.py, dashboard.py, ingest.py, gas_data.csv, requirements.txt
+
+Live real-time Impact Score integrated
+
+Live charts for CO₂, NO₂, SO₂ trends
+
+Role-based dashboards fully functional
+
+Recommendations included
+
+Ready to run locally in VS Code or on any server
+
+Clear comments and instructions for all features

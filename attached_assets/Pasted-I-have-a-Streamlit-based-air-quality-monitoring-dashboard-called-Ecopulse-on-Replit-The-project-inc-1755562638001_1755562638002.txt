@@ -1,0 +1,97 @@
+I have a Streamlit-based air quality monitoring dashboard called Ecopulse on Replit. The project includes:
+
+main.py → entry point
+
+dashboard.py → Streamlit UI
+
+ingest.py → simulated MQTT data feed
+
+gas_data.csv → simulated CO₂, NO₂, SO₂ data
+
+Current functionality:
+
+Monitors factory emissions (simulated)
+
+Shows real-time & hourly gas data
+
+Provides recommendations for emission reduction
+
+Predicts future pollution trends
+
+Task: Act as an expert full-stack and Streamlit developer and fully upgrade Ecopulse in one step, with the following requirements:
+
+Instructions:
+
+Review & Fix Existing Project:
+
+Fix all bugs, errors, and logical issues
+
+Ensure Streamlit widgets, charts, and layouts render correctly
+
+Optimize data handling from gas_data.csv
+
+Ensure Replit compatibility (ports, dependencies, paths)
+
+Refactor code for readability, maintainability, and modularity
+
+Add Signature Features:
+
+EcoPulse Impact Score (EIS): Combine CO₂, NO₂, SO₂ into a 0–100 score, color-coded (green/yellow/red), displayed as a gauge/progress bar
+
+Forecast Scenarios: Add an interactive slider to simulate emission reductions, dynamically updating predicted future air quality
+
+Integrate Role-Based Dashboards:
+
+Factory Role:
+
+Login-based view showing only its own emissions data
+
+Displays Impact Score, real-time/historical charts, recommendations, and forecast slider
+
+Receives alerts when pollution crosses thresholds
+
+Government/Admin Role:
+
+Login-based view showing all factories
+
+Displays Impact Score comparisons, violations, multi-factory trends
+
+Receives alerts for compliance violations
+
+Add Advanced Features & UI/UX Improvements:
+
+Interactive Visuals: Gauge charts for Impact Score, dynamic line/bar charts for trends, optional heatmaps
+
+Alerts & Notifications: Color-coded banners for threshold breaches, real-time pop-up warnings, factory-specific alerts
+
+Forecast Enhancements: Scenario comparison charts, predicted trend lines for next 24–48 hours
+
+Multi-Factory Dashboard (Government/Admin): Sortable tables, aggregate statistics, optional visual map if factories have locations
+
+UI/UX Improvements: Sidebar navigation, expandable sections with st.expander, theme toggle for light/dark mode
+
+Data Handling & Performance: Use @st.cache_data to cache CSV reads, smooth simulated real-time updates
+
+Hackathon “Wow Factor”: Interactive forecast slider + gauge combo, Factory vs Government side-by-side view, option to export reports in CSV or PDF
+
+Implementation Guidelines:
+
+Keep project modular; update dashboard.py for role-specific views
+
+Include clear comments/documentation for all new features
+
+Ensure real-time simulated data flows properly via MQTT + CSV
+
+Provide a step-by-step explanation of all changes
+
+Output Expectation:
+
+Fully corrected, optimized, and enhanced project files (main.py, dashboard.py, ingest.py, gas_data.csv, etc.)
+
+Impact Score and Forecast Scenarios integrated
+
+Role-based dashboards fully functional
+
+Advanced interactive visuals, alerts, forecasts, and UI/UX features included
+
+Ready-to-run on Replit without further modifications
